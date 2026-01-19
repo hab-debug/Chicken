@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- =========FAVICON========================== -->
+     <link rel="shortcut icon" href="assets/img/favicon.ico" type="image/x-icon">
+
+    <!-- ============REMIXICONS===================== -->
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+
+        
+     <!-- ============CSS============================= -->
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Chicken| Website</title>
+   
+</head>
+<body>
+   <header class="header" id="header"> 
+    <nav class="nav container">
+
+        <!-- Logo -->
+        <a href="#" class="nav__logo">
+            <img src="assets/logo.png" alt="image" class="nav__logo-img">
+            <span>Fried <br> Chicken</span>
+        </a>
+
+        <!-- Navigation Menu -->
+        <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link active-link">HOME</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">ABOUT</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#order" class="nav__link">ORDERS</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#combo" class="nav__link">COMBO</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">CONTACT</a>
+                </li>
+            </ul>
+
+            <!-- Close Button -->
+            <div class="nav__close" id="nav-close">X</div>
+
+        </div>
+
+        <!-- Toggle Button -->
+        <div class="nav__toggle" id="nav-toggle">
+            <i class="ri-apps-2-fill"></i>
+        </div>
+
+    </nav>
+</header>
+
+        <!-- ===============MAIN=================== -->
+    <main class="main">
+
+      <!-- ================ HOME ================= -->
+<section class="home section" id="home">
+    <div class="home__container container grid">
+
+        <!-- Home Data -->
+        <div class="home__data">
+            <h1 class="home__title">
+                Crispy & <br>
+                Tasty <span>Fried</span> <br>
+                <span>Chicken</span>
+            </h1>
+
+            <p class="home__description">
+                Enjoy our delicious fried chicken,
+                cooked to perfection with a crispy golden
+                crust and juicy tender meat. Perfect for any meal!
+            </p>
+
+            <a href="#about" class="button">
+                About Fried Chicken
+            </a>
+
+            <!-- Decorative Images (Text Area) -->
+            <img src="assets/chicken-1.png" alt="" class="home__dam-1">
+            <img src="assets/chicken-5.png" alt="" class="home__dam-2">
+        </div>
+
+        <!-- Home Images -->
+        <div class="home__images">
+            <img src="assets/home-img.png" alt="Fried chicken" class="home__img">
+
+            <!-- Decorative Images (Image Area) -->
+            <img src="assets/chicken-2.png" alt="" class="home__dam-3">
+            <img src="assets/chicken-3.png" alt="" class="home__dam-4">
+            <img src="assets/chicken-4.png" alt="" class="home__dam-5">
+        </div>
+
+    </div>
+</section>
+
+       <!-- =============== ABOUT ================= -->
+<section class="about section" id="about">
+    <div class="about__container container grid">
+
+        <!-- About Data -->
+        <div class="about__data">
+            <span class="section__subtitle">You'll Want To Try</span>
+
+            <h2 class="section__title">
+                More Than <br> Just One Bite
+            </h2>
+
+            <p class="about__description">
+                Our fried chicken is made with a special blend of herbs and spices,
+                giving it a unique and irresistible flavor.
+                Each piece is hand-breaded and cooked to perfection,
+                ensuring a crispy exterior and juicy interior.
+            </p>
+
+            <a href="#order" class="button">
+                Order Your Chicken Now
+            </a>
+        </div>
+
+        <!-- About Images -->
+        <div class="about__images">
+            <img src="assets/about-img-1.png" alt="" class="about__img-1">
+            <img src="assets/about-img-2.png" alt="" class="about__img-2">
+
+            <span class="about__tooltip about__tooltip-1">
+                Crispy & <br> Tasty
+            </span>
+
+            <span class="about__tooltip about__tooltip-2">
+                Best Recipe <br> Since 1990
+            </span>
+        </div>
+
+    </div>
+</section>
+
+      <!-- =============== ORDER ================= -->
+<section class="order section" id="order">
+
+    <h2 class="section__title">
+        The tastiest <br> & <span>Most Bitten</span>
+    </h2>
+
+    <div class="order__container container grid">
+
+        <!-- Order Card 1 -->
+        <article class="order__card">
+            <div class="order__shape-1"></div>
+
+            <img src="assets/order__img-1.png" alt="Mini chicken bucket" class="order__img-1">
+
+            <div class="order__tooltip-1">
+                <h3 class="order__title">1 Mini <br> Bucket</h3>
+                <span class="order__subtitle">Fried chicken</span>
+                <h3 class="order__price">$12</h3>
+
+                <button class="order__button">
+                    <i class="ri-shopping-bag-4-fill"></i>
+                </button>
+            </div>
+        </article>
+
+        <!-- Order Card 2 -->
+        <article class="order__card">
+            <div class="order__shape-2"></div>
+
+            <img src="assets/order__img-2.png" alt="Double mini chicken bucket" class="order__img-2">
+
+            <div class="order__tooltip-2">
+                <h3 class="order__title">2 Mini <br> Bucket</h3>
+                <span class="order__subtitle">Fried chicken</span>
+                <h3 class="order__price">$20</h3>
+
+                <button class="order__button">
+                    <i class="ri-shopping-bag-4-fill"></i>
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+     <!-- =============== COMBO ================= -->
+<section class="combo section" id="combo">
+
+    <!-- Section Title -->
+    <h2 class="section__title">
+        <span>Supreme</span> <br> Combo
+    </h2>
+
+    <div class="combo__container container grid">
+
+        <!-- Combo Content -->
+        <div class="combo__content">
+            <img src="assets/combo-img.png" alt="Fried chicken combo" class="combo__img">
+
+            <div class="combo__numbers">
+                <div class="combo__number">
+                    <span>1</span>
+                    <i class="ri-arrow-up-s-line"></i>
+                </div>
+                <div class="combo__number">
+                    <span>2</span>
+                    <i class="ri-arrow-up-s-line"></i>
+                </div>
+                <div class="combo__number">
+                    <span>3</span>
+                    <i class="ri-arrow-up-s-line"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Titles -->
+        <div class="combo__titles">
+            <h1 class="combo__title">COMBO</h1>
+            <h1 class="combo__title">COMBO</h1>
+            <h1 class="combo__title">COMBO</h1>
+            <h1 class="combo__title">COMBO</h1>
+            <h1 class="combo__title">COMBO</h1>
+        </div>
+
+        <!-- Combo Data -->
+        <div class="combo__data">
+            <div class="combo__info">
+                <b>1kg of</b> Fried Chicken
+            </div>
+            <div class="combo__price">$32</div>
+        </div>
+
+    </div>
+</section>
+
+     <!-- =============== CONTACT ================= -->
+<section class="contact section" id="contact">
+
+    <div class="contact__container container grid">
+
+        <!-- Contact Visual / Title -->
+        <div class="contact__data">
+            <h2 class="contact__title">
+                <span>FLAVOR</span> <br>
+                THAT <br>
+                STAYS IN <br>
+                THE MOUTH
+            </h2>
+
+            <!-- Decorative Images -->
+            <img src="assets/contact-img-1.png" alt="" class="contact__img-1">
+            <img src="assets/contact-img-2.png" alt="" class="contact__img-2">
+
+            <img src="assets/chicken-3.png" alt="" class="contact__dam-2">
+            <img src="assets/chicken-4.png" alt="" class="contact__dam-2">
+            <img src="assets/chicken-5.png" alt="" class="contact__dam-3">
+            <img src="assets/chicken-6.png" alt="" class="contact__dam-4">
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact__info grid">
+
+            <div>
+                <h3 class="contact__subtitle">Write to us</h3>
+
+                <div class="contact__social">
+                    <a href="https://api.whatsapp.com/send?phone=2347051234425&text=Hello,%20I%20need%20more%20information"
+                       target="_blank"
+                       class="contact__social-link">
+                        <i class="ri-whatsapp-fill"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank"
+                       class="contact__social-link">
+                        <i class="ri-instagram-fill"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/habeeb.ayelabegan.1"
+                       target="_blank"
+                       class="contact__social-link">
+                        <i class="ri-facebook-fill"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="contact__subtitle">Delivery</h3>
+                <address class="contact__address">
+                    +234 705 123 4425 <br>
+                    +234 906 972 1737
+                </address>
+            </div>
+
+            <div>
+                <h3 class="contact__subtitle">Location</h3>
+                <address class="contact__address">
+                    123 Main Street, City <br>
+                    Lagos, Nigeria
+                </address>
+            </div>
+
+            <div>
+                <h3 class="contact__subtitle">Attention</h3>
+                <address class="contact__address">
+                    Mon – Sun <br>
+                    8:00 AM – 8:00 PM
+                </address>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    </main>
+        <!-- =============FOOTER=================== -->
+    <footer class="footer">
+        <div class="footer__container container grid">
+            <div>
+                <a href="#" class="footer__logo">
+                    <img src="assets/logo.png" alt="image" class="footer__logo-img">
+                    <span>Fried <br> Chicken</span>
+                </a>
+            </div>
+
+            <div class="footer__content grid">
+                <div>
+                <h3 class="footer__title">Socials</h3>
+                
+                <div class="footer__social">
+                    <a href="http://www.facebook.com" target="_blank" class="footer__social-link">
+                        <i class="ri-facebook-circle-fill"></i>
+                    </a>
+                    <a href="http://www.instagram.com" target="_blank" class="footer__social-link">
+                        <i class="ri-instagram-fill"></i>
+                    </a>
+                    <a href="http://www.twitter.com" target="_blank" class="footer__social-link">
+                        <i class="ri-twitter-fill"></i>
+                    </a>
+                </div>
+                </div>
+
+                 <div>
+                <h3 class="footer__title">Payment methods</h3>  
+                          <div class="footer__pay">
+                            <img src="assets/footer-card-1.png" alt="image" class="footer__pay-card">
+                            <img src="assets/footer-card-2.png" alt="image" class="footer__pay-card">
+                            <img src="assets/footer-card-3.png" alt="image" class="footer__pay-card">
+                            <img src="assets/footer-card-4.png" alt="image" class="footer__pay-card">
+
+                          </div>
+                </div>
+
+                 <div>
+                <h3 class="footer__title">Subscribe for Offers</h3>
+                
+                <form class="footer__form">
+                    <input type="email" placeholder="Email" class="footer__input">
+                    <button type="submit" class="footer__button button">Subscribe</button>
+                </form>
+                 </div>
+                </div>
+            </div>
+
+            <span class="footer__copy">
+                &#169; 2024 Fried Chicken. All rights reserved By Habeeb.
+            </span>
+
+        <!-- ==============SCROLL UP====================== -->
+            <a href="#" class="scrollup" id="scroll-up">
+                <i class="ri-arrow-up-line"></i>
+            </a>
+
+        <!-- ============SCROLLREVEAL============================ -->
+         <script src="https://unpkg.com/scrollreveal"></script>
+
+    
+        <script src="main.js"></script>
+</body>
+</html>
